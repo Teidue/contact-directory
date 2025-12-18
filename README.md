@@ -1,4 +1,4 @@
-# Directorio de Contactos
+# Proyecto 1: Directorio de Contactos
 
 Monolito con backend Express + Prisma + PostgreSQL y frontend Next.js (React + TypeScript). Incluye CRUD de contactos con búsqueda, modales de crear/editar, confirmación de borrado y toasts de éxito/error.
 
