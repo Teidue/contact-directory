@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": "./",
+    "moduleResolution": "Node16",
+    "esModuleInterop": true
+  },
+  "include": ["src/scripts/seed.ts"]
+}
