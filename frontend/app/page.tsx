@@ -193,8 +193,29 @@ export default function HomePage() {
       </section>
 
       {loading ? (
-        <div className="rounded-xl border border-dashed border-border bg-white/5 px-6 py-10 text-center text-muted">
-          Cargando contactos...
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
+          {Array.from({ length: 6 }).map((_, i) => (
+            <div key={i} className="flex flex-col gap-4 rounded-2xl border border-border bg-card p-5 animate-pulse">
+              <div className="flex items-center gap-3">
+                <div className="h-11 w-11 shrink-0 rounded-full bg-white/10" />
+                <div className="flex-1 space-y-2">
+                  <div className="h-4 w-3/4 rounded bg-white/10" />
+                  <div className="h-3 w-1/2 rounded bg-white/10" />
+                </div>
+              </div>
+              <div className="space-y-2">
+                <div className="h-3 w-full rounded bg-white/10" />
+                <div className="h-3 w-3/4 rounded bg-white/10" />
+              </div>
+              <div className="flex items-center justify-between border-t border-border pt-2">
+                <div className="h-5 w-12 rounded-full bg-white/10" />
+                <div className="flex gap-1.5">
+                  <div className="h-6 w-16 rounded-lg bg-white/10" />
+                  <div className="h-6 w-20 rounded-lg bg-white/10" />
+                </div>
+              </div>
+            </div>
+          ))}
         </div>
       ) : contacts.length === 0 ? (
         <div className="rounded-xl border border-dashed border-border bg-white/5 px-6 py-10 text-center text-muted">
